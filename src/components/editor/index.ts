@@ -1,0 +1,6 @@
+export { default as EditorCanvas } from './EditorCanvas.vue'
+export { default as EditorToolbar } from './EditorToolbar.vue'
+export { default as ComponentPanel } from './ComponentPanel.vue'
+export { default as PropertiesPanel } from './PropertiesPanel.vue'
+export { default as LayersPanel } from './LayersPanel.vue'
+export { default as PagePanel } from './PagePanel.vue'
