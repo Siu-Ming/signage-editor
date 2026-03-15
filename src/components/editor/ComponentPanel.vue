@@ -34,9 +34,6 @@ function handleDragStart(e: DragEvent, type: ElementType) {
 
 <style scoped>
 .component-panel {
-  width: 200px;
-  background: #fff;
-  border-right: 1px solid #ddd;
   padding: 16px;
 }
 

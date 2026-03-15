@@ -55,9 +55,6 @@ function deleteItem(index: number) {
 
 <style scoped>
 .page-panel {
-  width: 240px;
-  background: #fff;
-  border-bottom: 1px solid #ddd;
   padding: 16px;
 }
 
